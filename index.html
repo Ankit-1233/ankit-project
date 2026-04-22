@@ -1,0 +1,1491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon proect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            border: border-box;
+            font-family: arial;
+        }
+
+        body {
+            background-color: #928779;
+            cursor: pointer;
+
+
+        }
+
+        .navbar {
+            height: 60px;
+            background-color: #0f1111;
+            color: white;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+        }
+
+        .nav-logo {
+            height: 50px;
+            width: 100px;
+        }
+
+        .logo {
+            background-image: url(images/amazon_logo.png);
+            width: 100%;
+            height: 50px;
+            background-size: cover;
+            margin-left: 2px;
+        }
+
+        .logo:hover {
+            border: 1px solid white;
+
+        }
+
+        .nav-address {
+            margin-left: 12px;
+
+
+
+
+        }
+
+        .nav-address:hover {
+            border: 1px solid white;
+
+
+        }
+
+        .add-icon {
+            display: flex;
+
+        }
+
+        .add-first {
+            color: #cccccc;
+            font-size: 0.8rem;
+            margin-left: 14px;
+        }
+
+        .add-sec {
+            font-size: 1rem;
+        }
+
+        .nav-search {
+            display: flex;
+            width: 620px;
+            height: 40px;
+            border-radius: 5px;
+            margin: 15px;
+            margin-left: 32px;
+        }
+
+        .nav-search:hover {
+            border: 3px solid rgb(255, 94, 0);
+            border-radius: 5px;
+        }
+
+        .search-select {
+            background-color: #f3f3f3f2;
+            width: 50px;
+            text-align: center;
+            border-top-left-radius: 3px;
+            border-bottom-left-radius: 3px;
+            border: none;
+            cursor: pointer;
+        }
+
+
+        input {
+            width: 620px;
+            font-size: 1rem;
+            border: 1px solid white;
+            background-color: white;
+
+        }
+
+        .search-icon {
+            width: 50px;
+            background-color: #e27125;
+            border: none;
+            display: flex;
+            cursor: pointer;
+            align-items: center;
+            justify-content: center;
+            border-top-right-radius: 3px;
+            border-bottom-right-radius: 3px;
+            font-size: 1.2rem;
+        }
+
+        span {
+            font-size: 0.8rem;
+        }
+
+        .nav-sec {
+            font-weight: 700;
+        }
+
+        .nav-signin {
+            margin-left: 32px;
+        }
+
+        .nav-signin:hover {
+            border: 1px solid white;
+            border-radius: 1px;
+            cursor: pointer;
+
+        }
+
+        .nav-return {
+            margin-left: 32px;
+        }
+
+        .nav-return:hover {
+            border: 1px solid white;
+            border-radius: 1px;
+            cursor: pointer;
+        }
+
+        .nav-cart i {
+            font-size: 30px;
+            margin-left: 32px;
+
+        }
+
+        .nav-cart i:hover {
+            border-radius: 1px;
+            border: 1px solid white;
+            cursor: pointer;
+
+        }
+
+
+        .pannel {
+            margin-top: 60px;
+            height: 40px;
+            background-color: #222f3d;
+            color: white;
+            display: flex;
+            align-items: center;
+            /* justify-content: space-evenly; */
+        }
+
+        .pannel-option span {
+            display: inline-flex;
+            font-size: 0.85rem;
+            margin-left: 20px;
+            height: 30px;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        .pannel-option i {
+            cursor: pointer;
+        }
+
+        .pannel-option span:hover {
+            border: 1px solid white;
+            cursor: pointer;
+
+        }
+
+        .hero-section {
+            background-image: url(images/mint.jpg);
+            height: 600px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .box1,
+        .box2,
+        .box3,
+        .box4 {
+            height: 420px;
+            width: 320px;
+            background-color: #ffffff;
+            margin-top: 305px;
+            margin-left: 12px;
+
+        }
+
+        .box5,
+        .box6,
+        .box7,
+        .box8 {
+            height: 420px;
+            width: 320px;
+            background-color: #ffffff;
+            margin-top: 20px;
+            margin-left: 12px;
+            /* display: flex; */
+
+        }
+
+        .box9,
+        .box10,
+        .box11,
+        .box12,
+        .box13 {
+            height: 420px;
+            width: 320px;
+            background-color: #ffffff;
+            margin-top: 20px;
+            margin-left: 12px;
+            display: flex;
+        }
+
+
+        .box1 h1 {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box1 img {
+            width: 129.88px;
+            height: 103.2px;
+            margin-left: 20px;
+            margin-top: 20px;
+            background-size: cover;
+        }
+
+        .box-igm {
+            height: 164px;
+            width: 150px;
+            /* background-color: #0f1111; */
+            color: #0f1111;
+        }
+
+        .box-igm p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box .box1 p {
+            margin-left: 20px;
+            font-size: 12px;
+            justify-content: center;
+        }
+
+        .box-bulk {
+            display: flex;
+        }
+
+        .box-bulk p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box-bulk2 {
+            display: flex;
+        }
+
+        .box-chair p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box-kitchen p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box1 a {
+            font-size: 12px;
+            margin-left: 20px;
+
+        }
+
+        .box2 h2 {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box2 img {
+            width: 129.88px;
+            height: 103.2px;
+            margin-left: 20px;
+            margin-top: 20px;
+            background-size: cover;
+        }
+
+        .box-igm3 {
+            height: 164px;
+            width: 150px;
+            /* background-color: #0f1111; */
+            color: #0f1111;
+        }
+
+        .box2-igm3 {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box .box2 p {
+            margin-left: 20px;
+            font-size: 12px;
+            justify-content: center;
+        }
+
+        .box-bulk3 {
+            display: flex;
+        }
+
+        .box-bulk3 p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box-bulk4 {
+            display: flex;
+        }
+
+        .box-home p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box-light p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box2 a {
+            font-size: 12px;
+            margin-left: 20px;
+            padding: 93px;
+        }
+
+        .box3 h3 {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box3 img {
+            width: 129.88px;
+            height: 103.2px;
+            margin-left: 20px;
+            margin-top: 20px;
+            background-size: cover;
+        }
+
+        .box-ac {
+            height: 164px;
+            width: 150px;
+            /* background-color: #0f1111; */
+            color: #0f1111;
+        }
+
+        .box3-box-ac {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box .box-ac p {
+            margin-left: 20px;
+            font-size: 12px;
+            justify-content: center;
+        }
+
+        .box-bulk4 {
+            display: flex;
+        }
+
+        .box-bulk4 p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box-bulk5 {
+            display: flex;
+        }
+
+        .box-mc p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box-wm p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box3 a {
+            font-size: 12px;
+            margin-left: 20px;
+            padding: 93px;
+        }
+
+        .box4 h4 {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+
+        }
+
+        button {
+            /* display: flex; */
+            display: block;
+            margin: 20px auto;
+            height: 35px;
+            width: 275px;
+            border-radius: 20px;
+            border: none;
+            background-color: #ffbb00;
+            cursor: pointer;
+            font-size: 15px;
+
+
+        }
+
+        .box4 img {
+            display: block;
+            margin: 20px auto;
+
+        }
+
+        .box4 p {
+            margin: 20px;
+            color: blue;
+        }
+
+        .stars {
+            margin-left: 20px;
+            color: #e27125;
+        }
+
+        .box5 h5 {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box5 img {
+            width: 129.88px;
+            height: 103.2px;
+            margin-left: 20px;
+            margin-top: 20px;
+            background-size: cover;
+        }
+
+        .cleaning {
+            height: 164px;
+            width: 150px;
+            /* background-color: #0f1111; */
+            color: #0f1111;
+        }
+
+        .box3-cleaning {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .cleaning p {
+            margin-left: 20px;
+            font-size: 12px;
+            justify-content: center;
+        }
+
+        .bulk6 {
+            display: flex;
+        }
+
+        .bulk6 p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .bulk7 {
+            display: flex;
+        }
+
+        .home-tools p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .wallpapers p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box5 a {
+            font-size: 12px;
+            margin-left: 20px;
+            padding: 93px;
+        }
+
+        .box6 h5 {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box6 img {
+            width: 129.88px;
+            height: 103.2px;
+            margin-left: 20px;
+            margin-top: 20px;
+            background-size: cover;
+        }
+
+        .bedsheet {
+            height: 164px;
+            width: 150px;
+            /* background-color: #0f1111; */
+            color: #0f1111;
+        }
+
+        .box6-bedsheet {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .bedsheet p {
+            margin-left: 20px;
+            font-size: 12px;
+            justify-content: center;
+        }
+
+        .bulk8 {
+            display: flex;
+        }
+
+        .bulk8 p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .bulk9 {
+            display: flex;
+        }
+
+        .bulk9 .curtains {
+            margin-right: 20px;
+            border-radius: 10px;
+        }
+
+        .dear p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .curtains p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box6 a {
+            font-size: 12px;
+            margin-left: 20px;
+            padding: 93px;
+        }
+
+        .box8 h5 {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box8 img {
+            width: 129.88px;
+            height: 103.2px;
+            margin-left: 20px;
+            margin-top: 20px;
+            background-size: cover;
+        }
+
+        .boat {
+            height: 164px;
+            width: 150px;
+            /* background-color: #0f1111; */
+            color: #0f1111;
+        }
+
+        .box8-boat {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .boat p {
+            margin-left: 20px;
+            font-size: 12px;
+            justify-content: center;
+        }
+
+        .bulk10 {
+            display: flex;
+        }
+
+        .bulk10 p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .bulk11 {
+            display: flex;
+        }
+
+        .bulk11 .z {
+            margin-right: 20px;
+            border-radius: 10px;
+        }
+
+        .noise p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .z p {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .box8 a {
+            font-size: 12px;
+            margin-left: 20px;
+            padding: 93px;
+        }
+
+        .box10 {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .box10 img {
+            width: 83px;
+            height: 154px;
+            margin-left: 50px;
+        }
+
+        .box10 h5 {
+            font-size: 20px;
+            margin-top: 20px;
+            margin-left: 20px;
+        }
+
+        .box10 a {
+            font-size: 12px;
+            margin-left: 20px;
+            /* padding: 93px; */
+        }
+
+        .box11 {
+            flex-direction: column;
+        }
+
+        .box11 p {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+
+        .box11 .img-soap {
+            display: flex;
+            justify-content: center;
+            height: 192px;
+            margin-top: 20px;
+        }
+
+
+        .p1 {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .p2 {
+            font-size: 24px;
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .products {
+            display: flex;
+            margin-left: 10px;
+        }
+
+        .an4 {
+            height: 57px;
+            width: 75px;
+            border: 3px solid blue;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .an5 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .an6 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .an7 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+            /* color: #333; */
+        }
+
+        .an8 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+            /* color: #333; */
+        }
+
+        .box12 {
+            flex-direction: column;
+            /* overflow: scroll; */
+        }
+
+        .box12 p {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+
+        .box12 .img-soap {
+            display: flex;
+            justify-content: center;
+            height: 192px;
+            margin-top: 84px;
+            overflow: scroll;
+            margin-left: 20px;
+        }
+
+
+        .p1 {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .p2 {
+            font-size: 24px;
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .box13 p {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+
+        .box13 {
+            display: flex;
+            flex-wrap: wrap;
+
+        }
+
+        .box13 img {
+            margin-left: 40px;
+        }
+
+        .box13 a {
+            margin-left: 20px;
+            font-size: 12px;
+        }
+
+        .box9 {
+            flex-direction: column;
+        }
+
+        .box9 p {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+            font-weight: bolder;
+        }
+
+        .box9 .img-soap {
+            display: flex;
+            justify-content: center;
+            height: 192px;
+            margin-top: 20px;
+        }
+
+        .p1 {
+            font-size: 12px;
+            margin-left: 20px;
+        }
+
+        .p2 {
+            font-size: 24px;
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .products {
+            display: flex;
+            margin-left: 10px;
+        }
+
+        .an1 {
+            height: 57px;
+            width: 75px;
+            border: 3px solid blue;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .an2 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+
+
+        }
+
+        .an3 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+
+        }
+
+        .an4 {
+            height: 57px;
+            width: 57px;
+            border: 3px solid blue;
+            margin-left: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            cursor: pointer;
+            /* color: #333; */
+        }
+
+        .items {
+            height: 285px;
+            width: 1316px;
+            background-color: white;
+            margin-top: 20px;
+            margin-left: 13px;
+            /* display: flex;
+            overflow: scroll; */
+        }
+
+        .bike {
+            display: flex;
+            overflow: scroll;
+            margin-top: 8px;
+        }
+
+        .items p {
+            font-size: 23px;
+            margin-top: 20px;
+            margin-left: 20px;
+            font-weight: bold;
+
+        }
+
+        .pg {
+            height: 285px;
+            width: 1316px;
+            background-color: white;
+            margin-top: 20px;
+            margin-left: 13px;
+            /* display: flex;
+            overflow: scroll; */
+        }
+
+        .pg p {
+            font-size: 23px;
+            margin-left: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .fr {
+            display: flex;
+            overflow: scroll;
+        }
+
+        .fr img {
+            height: 200px;
+            margin-top: 12px;
+            margin-left: 20px;
+            border-radius: 5px;
+        }
+
+        .footer-nav {
+            height: 49px;
+            /* width: 1343; */
+            background-color: #37475a;
+            /* color: white; */
+            /* text-align: center; */
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            cursor: pointer;
+
+        }
+
+        .footer-nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-nav:hover {
+            background-color: #485e79;
+        }
+
+        .footer {
+            height: 452px;
+            width: 1343px;
+            background-color: #232f3e;
+        }
+
+        .elements {
+            display: flex;
+            margin-top: 40px;
+            margin-left: 96px;
+            gap: 10rem;
+            color: white;
+
+        }
+
+        .get-to-know-us {
+            flex-direction: column;
+
+        }
+
+        .get-to-know-us p {
+            margin-bottom: 10px;
+            font-size: 13px;
+
+            /* text-decoration: underline; */
+        }
+
+        .am {
+            font-size: larger;
+            font-weight: bolder;
+            color: white;
+        }
+
+        .contact-with-us {
+            flex-direction: column;
+        }
+
+        .contact-with-us p {
+            margin-bottom: 10px;
+            font-size: 13px;
+
+            /* text-decoration: underline; */
+        }
+
+        .cws {
+            font-size: larger;
+            font-weight: bolder;
+            color: white;
+        }
+
+        .make-money-with-us {
+            flex-direction: column;
+        }
+
+        .make-money-with-us p {
+            margin-bottom: 10px;
+            font-size: 13px;
+
+
+        }
+
+        .make-money-with-us .mms {
+            font-size: larger;
+            font-weight: bolder;
+            color: white;
+
+        }
+
+        .let-us-help-you {
+            flex-direction: column;
+        }
+
+        .let-us-help-you p {
+            margin-bottom: 10px;
+            font-size: 13px;
+
+        }
+
+        .let-us-help-you .lhu {
+            font-size: larger;
+            font-weight: bolder;
+            color: white;
+
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.25);
+            /* margin-top: 50; */
+        }
+        .amazon0{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 37px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo">
+                <div class="logo">
+                </div>
+            </div>
+            <div class="nav-address">
+                <p class="add-first">Delivering to baripada 757001</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-sec">Update location</p>
+                </div>
+            </div>
+            <div class="nav-search">
+                <select class="search-select">
+                    <option> All</option>
+                </select>
+                <input type="text" placeholder="Search Amajon.in">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="nav-signin">
+                <p><span>Hello, sign in</span></p>
+                <p class="nav-sec">Account & List</p>
+            </div>
+            <div class="nav-return">
+                <p><span>Return</span></p>
+                <p class="nav-sec">& Orders</p>
+            </div>
+            <div class="nav-cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                cart
+            </div>
+        </div>
+        <div class="pannel">
+            <div class="pannel-all">
+                <div class="pannel-option">
+                    <i class="fa-solid fa-bars"></i>
+                    <span class="all">All</span>
+                    <span>Fresh</span>
+                    <span>MX Player</span>
+                    <span>Sell</span>
+                    <span>Bestsellers</span>
+                    <span>Today's Deals</span>
+                    <span>Mobiles</span>
+                    <span>Customer Service</span>
+                    <span>Prime</span>
+                    <span>New Releases</span>
+                    <span>Amazon Pay</span>
+                    <span>Fashion</span>
+                    <span>Electronics</span>
+                    <span>Home & Kitchen</span>
+                    <span>Books</span>
+                </div>
+            </div>
+        </div>
+
+    </header>
+    <div class="hero-section">
+        <div class="box1">
+            <h1>Bulk order discounts + Up to 18% GST savings</h1>
+            <div class="box-bulk">
+                <div class="box-igm">
+                    <img src="images/laptop.jpg" alt="">
+                    <p>Up to 45% off | <br>Laptops</p>
+                </div>
+                <div class="box-igm2">
+                    <img src="images/kitchen.jpg" alt="">
+                    <p>Up to 60% off | kitchen applience</p>
+                </div>
+            </div>
+            <div class="box-bulk2">
+                <div class="box-chair">
+                    <img src="images/chair.jpg" alt="">
+                    <p>Min. 50% off | office <br>furniture</p>
+                </div>
+                <div class="box-kitchen">
+                    <img src="images/amazon box.jpg" alt="">
+                    <p>Up to 60% off | for business purchase</p>
+                </div>
+            </div>
+            <a href="#">Create a free Account</a>
+        </div>
+
+        <div class="box2">
+            <h2>Revamap your home in style</h2>
+            <div class="box-bulk3">
+                <div class="box-igm3">
+                    <img src="images/covers.jpg" alt="">
+                    <p>Cushion covers bedsheet & more</p>
+                </div>
+                <div class="box-igm4">
+                    <img src="images/vases.jpg" alt="">
+                    <p>Figurines vases and more</p>
+                </div>
+            </div>
+            <div class="box-bulk4">
+                <div class="box-home">
+                    <img src="images/home.jpg" alt="">
+                    <p>Home storage</p>
+                </div>
+                <div class="box-light">
+                    <img src="images/light.jpg" alt="">
+                    <p>Lighting solution</p>
+                </div>
+            </div>
+            <a href="#">Explore all</a>
+        </div>
+
+
+        <div class="box3">
+            <h3>Applience for you home | up to 50% off</h3>
+            <div class="box-bulk4">
+                <div class="box-ac">
+                    <img src="images/ac.jpg" alt="">
+                    <p>Cushion covers bedsheet & more</p>
+                </div>
+                <div class="box-freeze">
+                    <img src="images/freeze.jpg" alt="">
+                    <p>Figurines vases and more</p>
+                </div>
+            </div>
+            <div class="box-bulk5">
+                <div class="box-mc">
+                    <img src="images/mc.jpg" alt="">
+                    <p>Home storage</p>
+                </div>
+                <div class="box-wm">
+                    <img src="images/wm.jpg" alt="">
+                    <p>Lighting solution</p>
+                </div>
+            </div>
+            <a href="#">See more</a>
+        </div>
+        <div class="box4">
+            <h4>Sign in your best experience</h4>
+            <button>Sign in securely</button>
+            <img src="images/trolly.jpg" alt="">
+            <p>DKNY Allure Range trolley Bag</p>
+            <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star"></i>
+            </div>
+        </div>
+        <div class="box5">
+            <h5>Starting 49 | Deals on home essential</h5>
+            <div class="bulk6"> <!--  box-bulk4 -->
+                <div class="cleaning"> <!-- box-ac-->
+                    <img src="images/cleaning.jpg" alt="">
+                    <p>Cleaning supplies</p>
+                </div>
+                <div class="bathroom"> <!--box-freeze-->
+                    <img src="images/bathroom.jpg" alt="">
+                    <p>bathroom accessories</p>
+                </div>
+            </div>
+            <div class="bulk7">
+                <div class="home-tools"> <!--box-mc-->
+                    <img src="images/hometools.jpg" alt="">
+                    <p>Home home-tools</p>
+                </div>
+                <div class="wallpapers"> <!--box-wm-->
+                    <img src="images/wallpapers.jpg" alt="">
+                    <p>wallpapers</p>
+                </div>
+            </div>
+            <a href="#">Explore</a>
+        </div>
+
+        <div class="box6">
+            <h5>Starting ₹199 | Amazon Brands & more</h5>
+            <div class="bulk8"> <!--   -->
+                <div class="bedsheet"> <!-- -->
+                    <img src="images/bed.jpg" alt="">
+                    <p>Starting ₹199 | Bedsheets</p>
+                </div>
+                <div class="table"> <!---->
+                    <img src="images/table.jpg" alt="">
+                    <p>Maximum 40% Off | Ironing board and more</p>
+                </div>
+            </div>
+            <div class="bulk9">
+                <div class="dear"> <!---->
+                    <img src="images/dear.jpg" alt="">
+                    <p>Up to 60% off | Home decor</p>
+                </div>
+                <div class="curtains"> <!---->
+                    <img src="images/curtains.jpg" alt="">
+                    <p>Starting ₹199 | curtains</p>
+                </div>
+            </div>
+            <a href="#">Explore</a>
+        </div>
+        <div class="box8">
+            <h5>Starting ₹149 | <br>Headphones</h5>
+            <div class="bulk10"> <!--   -->
+                <div class="boat"> <!--bedsheet -->
+                    <img src="images/boat.jpg" alt="">
+                    <p>Starting ₹249 | Boat</p>
+                </div>
+                <div class="boult"> <!--table-->
+                    <img src="images/boult.jpg" alt="">
+                    <p>Starting ₹349 | Boult</p>
+                </div>
+            </div>
+            <div class="bulk11">
+                <div class="noise"> <!--dear-->
+                    <img src="images/noise.jpg" alt="">
+                    <p>Starting ₹649 | Noise</p>
+                </div>
+                <div class="z"> <!--curtains-->
+                    <img src="images/zebronics.jpg" alt="">
+                    <p>Starting ₹149 | zebronics</p>
+                </div>
+            </div>
+            <a href="#">Explore</a>
+        </div>
+
+        <div class="box10">
+            <h5>Continue Shoping Deals</h5>
+            <img src="images/st1.jpg" alt="">
+            <img src="images/st2.jpg" alt="">
+            <img src="images/st3.jpg" alt="">
+            <img src="images/st4.jpg" alt="">
+            <a href="#">See more Deals</a>
+        </div>
+
+
+        <div class="items">
+            <p>Starting ₹70,348 | From daily commutes to weekend thrills <a href="#">See all</a></p>
+            <div class="bike">
+                <img src="images/bike17.jpg" alt="">
+                <img src="images/bike2.jpg" alt="">
+                <img src="images/bike3.jpg" alt="">
+                <img src="images/bike4.jpg" alt="">
+                <img src="images/bike6.jpg" alt="">
+                <img src="images/bike7.jpg" alt="">
+                <img src="images/bike8.jpg" alt="">
+                <img src="images/bike9.jpg" alt="">
+                <img src="images/bike10.jpg" alt="">
+                <img src="images/bike11.jpg" alt="">
+                <img src="images/bike13.jpg" alt="">
+                <img src="images/bike14.jpg" alt="">
+                <img src="images/bike15.jpg" alt="">
+                <img src="images/bike16.jpg" alt="">
+                <img src="images/bike18.jpg" alt="">
+                <img src="images/bike1.jpg" alt="">
+                <img src="images/bike9.jpg" alt="">
+                <img src="images/bike10.jpg" alt="">
+                <img src="images/bike11.jpg" alt="">
+                <img src="images/bike13.jpg" alt="">
+            </div>
+        </div>
+
+        <div class="box9">
+            <p> Best sellers in beauty</p>
+            <div class="img-soap"> <img src="images/soap.jpg" alt=""></div>
+            <p1 class="p1"> Ghar Soaps Sandalwood & Saffron Magic Soaps For Bath (100 Gms Pack Of 2) | Paraben Free...
+            </p1>
+            <p2 class="p2"> ₹265.00</p2>
+
+            <div class="products">
+                <div class="an1"> <img src="images/sp.jpg" class="img1"></div>
+                <div class="an2"><img src="images/gr.jpg" class="img2"></div>
+                <div class="an3"><img src="images/oil.jpg" class="img3"></div>
+                <div class="an4"><img src="images/fcw.jpg" class="img4"></div>
+            </div>
+
+        </div>
+
+
+        <div class="box11">
+            <p> Keep shoaping for</p>
+            <div class="img-soap"> <img src="images/bgt.jpg" alt=""></div>
+            <p1 class="p1">SWISS MILITARY Black Gold Collection Jade Hard Top Trolley Bag, Durable PC Luggage…
+            </p1>
+            <p2 class="p2"> ₹8,029.00</p2>
+
+            <div class="products">
+                <div class="an5"> <img src="images/tbg.jpg" class="img4"></div>
+                <div class="an6"><img src="images/tbg1.jpg" class="img5"></div>
+                <div class="an7"><img src="images/tbg2.jpg" class="img6"></div>
+                <div class="an8"><img src="images/tbg5.jpg" class="img7"></div>
+            </div>
+        </div>
+
+
+        <div class="box12">
+            <p> Keep shoaping for</p>
+            <div class="img-soap">
+                <img src="images/rb4.jpg" alt="">
+                <img src="images/rb2.jpg" alt="">
+                <img src="images/rb3.jpg" alt="">
+                <img src="images/rb1.jpg" alt="">
+                <img src="images/rb5.jpg" alt="">
+                <img src="images/rb6.jpg" alt="">
+                <img src="images/rb7.jpg" alt="">
+                <img src="images/rb8.jpg" alt="">
+            </div>
+            <p1 class="p1">qwik3D Dummy 13 Fully Articulated Action Figure | 3D Printed Robot Asse…
+            </p1>
+            <p2 class="p2"> ₹256.00</p2>
+        </div>
+
+
+
+        <div class="box13">
+            <p>Customers, Most-Loved Fashion for you</p>
+            <img src="images/trolly.jpg" alt="">
+            <img src="images/trolly2.jpg" alt="">
+            <img src="images/trolly3.jpg" alt="">
+            <img src="images/trolly4.jpg" alt="">
+            <a href="#">Explore more</a>
+        </div>
+        <div class="pg">
+            <p>Up to 60% Off | Smart furniture for every room <a href="#">See all</a></p>
+            <div class="fr">
+                <img src="images/f1.jpg" alt="">
+                <img src="images/f2.jpg" alt="">
+                <img src="images/f3.jpg" alt="">
+                <img src="images/f4.jpg" alt="">
+                <img src="images/f5.jpg" alt="">
+                <img src="images/f6.jpg" alt="">
+                <img src="images/f7.jpg" alt="">
+                <img src="images/f8.jpg" alt="">
+                <img src="images/f9.jpg" alt="">
+                <img src="images/f10.jpg" alt="">
+                <img src="images/f11.jpg" alt="">
+                <img src="images/f12.jpg" alt="">
+                <img src="images/f13.jpg" alt="">
+                <img src="images/f15.jpg" alt="">
+                <img src="images/f16.jpg" alt="">
+                <img src="images/f1.jpg" alt="">
+                <img src="images/f5.jpg" alt="">
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-nav"><a href="#">Back to top</a></div>
+            <div class="elements">
+                <div class="get-to-know-us">
+                    <t class="am">Get to know us</t>
+                    <p>About Amazon</p>
+                    <p>Carrers</p>
+                    <p>Press Releases</p>
+                    <p>Amazon Science</p>
+                </div>
+                <div class="contact-with-us">
+                    <t class="cws"> Contact with us</t>
+                    <p>facebook</p>
+                    <p>twiter</p>
+                    <p>Instagram</p>
+
+                </div>
+                <div class="make-money-with-us">
+                    <t class="mms">Make Money with Us</t>
+                    <p>Sell on Amazon</p>
+                    <p>sell under Amazon <br>Accelerator</p>
+                    <p>Protect and build your brand </p>
+                    <p>Amazon Global Selling</p>
+                    <p>Supply to Amaxon</p>
+                    <p>Become an Affiliate</p>
+                    <p>Fulfilment by Amazon</p>
+                    <p>Advertise your products</p>
+                    <p>Amazon pay on marchent</p>
+                </div>
+
+                <div class="let-us-help-you">
+                    <t class="lhu">Let us help you</t>
+                    <p>Your Account</p>
+                    <p>Return center</p>
+                    <p>Recalls and Products safty <br>Alert </p>
+                    <p>100% Purchase Protction</p>
+                    <p>Amazon App Download </p>
+                    <p>Help</p>
+
+                </div>
+            </div>
+            <hr>
+            <div class="amazon0">
+                <img src="images/amazon 0.png" alt="">
+                <!-- <button class="click-me">click-me</button> -->
+            </div>
+        </div>
+    </div>
+
+    </div>
+   
+    
+</body>
+
+</html>
